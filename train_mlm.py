@@ -69,7 +69,7 @@ def main():
         output_dir=output_dir,
         eval_strategy="epoch",
         learning_rate=2e-5,
-        num_train_epochs=3, # 3 Epochs is good for a thesis proof of concept
+        num_train_epochs=3, # 3 Epochs is good for a proof of concept
         weight_decay=0.01,
         per_device_train_batch_size=8, # Small batch size to avoid out-of-memory on laptops
         per_device_eval_batch_size=8,

@@ -132,7 +132,7 @@ def main():
     print(f"Average Humanized AI Signature:    {avg_final:.2f}%")
     print(f"TOTAL AI DETECTION REDUCTION:      {bypass_drop:.2f}%")
     print("="*50)
-    print("\nEvaluation Complete! You can copy these metrics directly into your FYP thesis.")
+    print("\nEvaluation Complete!")
 
 if __name__ == "__main__":
     main()
