@@ -1,6 +1,7 @@
 import os
 import re
 from fastapi import FastAPI, HTTPException
+from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from transformers import pipeline
 import nltk
@@ -13,6 +14,16 @@ except LookupError:
     nltk.download('vader_lexicon', quiet=True)
 
 app = FastAPI(title="Humanify ML Ensemble Engine")
+
+# Configure CORS to allow requests from frontend (e.g., localhost:3000)
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
 sia = SentimentIntensityAnalyzer()
 
 # Define paths for our experts
